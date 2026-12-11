@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #333; background: #fafafa; }
+#root { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; width: 100%; max-width: 1000px; margin: 0 auto; padding: 24px 16px; text-align: center; }
+h1, h2 { color: #7b2d8b; }
+.header { text-align: center; padding: 12px; background: #fff; }
+.header h1 { font-size: 20px; margin: 4px; color: #222; }
+.header p { margin: 4px; }
+.navbar { display: flex; justify-content: center; gap: 28px; padding: 14px; background: #e3bde6; }
+.navbar a { color: #3d1247; text-decoration: none; font-weight: bold; }
+.navbar a:hover { text-decoration: underline; }
+.footer { text-align: center; background: #e3bde6; padding: 10px; font-size: 14px; }
+.footer p { margin: 4px; }
+a { color: #7b2d8b; }
+button { background: #f1dcc0; border: 0; border-radius: 6px; padding: 8px 14px; cursor: pointer; font: inherit; }
+button:hover { background: #e6c79c; }
+button.danger { background: #f4c7c3; }
+input, select { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 6px; font: inherit; }
+input:focus, select:focus { border-color: #7b2d8b; outline: 2px solid #e3bde6; }
+.actions { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-bottom: 20px; }
+.actions input { max-width: 320px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+.card, .panel, .student-form { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.1); padding: 20px; }
+.card img, .panel img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; }
+.card-actions { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-top: 12px; }
+.panel { max-width: 640px; margin: 0 auto; }
+.student-form { max-width: 480px; margin: 0 auto 24px; text-align: left; }
+.student-form h2 { text-align: center; }
+.form-group { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
+.form-group label { font-weight: bold; }
+.erreur { color: #c0392b; font-size: 14px; }
+.student-form button { display: block; margin: 0 auto; }
